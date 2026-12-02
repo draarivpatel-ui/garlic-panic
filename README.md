@@ -4,7 +4,7 @@ Garlic Panic! is a fast-paced WarioWare-style kitchen microgame collection I bui
 
 ![Garlic Panic title screen](screenshot1.png)
 
-* **Play in Your Browser:** [https://aariv.me/garlic-panic/](https://aariv.me/garlic-panic/)
+* **Play in Your Browser:** [https://aariv.xyz/garlic-panic/](https://aariv.xyz/garlic-panic/)
 * **Source Repository:** [https://github.com/draarivpatel-ui/garlic-panic](https://github.com/draarivpatel-ui/garlic-panic)
 
 ## Screenshots
@@ -35,7 +35,7 @@ Since Wario's favorite food is garlic, I made the player a five-clove garlic bul
 ## How to Play or Run Locally
 
 ### Play in the Browser
-Open [https://aariv.me/garlic-panic/](https://aariv.me/garlic-panic/) (or open `index.html` locally). Because Godot 4 WebAssembly exports create large `.wasm` and `.pck` bundles with `SharedArrayBuffer` header requirements on static hosts, I also wrote `index.html` as a 60fps HTML5 Canvas + Web Audio port that mirrors the exact 640x360 coordinates, SVG sprites, and `Global` state machine of my GDScript files. You can play the full 12-round campaign or click any of the 6 microgames on the title screen to practice it directly.
+Open [https://aariv.xyz/garlic-panic/](https://aariv.xyz/garlic-panic/) (or open `index.html` locally). Because Godot 4 WebAssembly exports create large `.wasm` and `.pck` bundles with `SharedArrayBuffer` header requirements on static hosts, I also wrote `index.html` as a 60fps HTML5 Canvas + Web Audio port that mirrors the exact 640x360 coordinates, SVG sprites, and `Global` state machine of my GDScript files. You can play the full 12-round campaign or click any of the 6 microgames on the title screen to practice it directly.
 
 ### Open in Godot 4
 1. Install [Godot 4.x](https://godotengine.org/download).
